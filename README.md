@@ -95,6 +95,7 @@
 
 ## C 
 
+- [jhaizhou-ops/pal98-hd](https://github.com/jhaizhou-ops/pal98-hd) - 仙剑奇侠传98柔情版高清重制（SDLPAL 分支）
 - [librekeys/pico-fido2](https://github.com/librekeys/pico-fido2) - Pico Fido + Pico OpenPGP
 - [tsl0922/EPD-nRF5](https://github.com/tsl0922/EPD-nRF5) - E-paper display firmware for Nordic nRF51/nRF52, with support for image transfer, OTA update.
 - [dengxibo/sumatrapdf-plus](https://github.com/dengxibo/sumatrapdf-plus) - SumatraPDF fork: Chinese EPUB/MOBI, smart PDF dark mode, OCR, TTS, offline dictionary.
